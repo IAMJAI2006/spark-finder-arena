@@ -190,6 +190,8 @@ export function mount(root, ctx) {
       <div class="row"><button class="btn btn-primary" data-again>▶ Play again</button><a class="btn btn-ghost" href="#/">Home</a></div>
     </section>`;
     stage.querySelector('[data-again]').onclick = () => ctx.rerender();
+    const chipLevel = root.querySelector('.me-chip small');
+    if (chipLevel) chipLevel.textContent = `Lv ${lv.level}`;
     if (r.is_best || r.rank <= 3) { confetti(); sound.fanfare(); }
   }
 

@@ -154,7 +154,7 @@ function hostRoom(root, ctx, code) {
         <div class="giant-code">${code}</div>
       </div>
       <div class="panel lobby-players">
-        <div class="panel-head"><h2>Explorers <span class="count" id="pcount">0</span></h2><span class="muted live"><span class="dot"></span> Presence</span></div>
+        <div class="panel-head"><h2>Explorers <span class="count-pill" id="pcount">0</span></h2><span class="muted live"><span class="dot"></span> Presence</span></div>
         <div class="player-cloud" id="cloud"></div>
         <button class="btn btn-primary btn-xl" data-next disabled>Start the game ▶</button>
         <p class="muted tiny">${room.total_rounds} rounds · ${room.round_seconds} seconds each · Faster answers score more · The last round can be an AI-written Spark Riddle ✨</p>

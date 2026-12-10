@@ -106,6 +106,6 @@ export async function careerMatch(runInd: Record<string, number>, allInd: Record
   const role = aiRole ?? pick(candidates);
   const message = aiRole && isText(out!.message, 10, 400)
     ? String(out!.message).trim()
-    : `${name}, you found the most sparks in ${ind.name}! ${role.name}s are ${role.archetype.replace(/^The /, "the ")}s: ${role.description} ${ind.subject} will help you get there.`;
+    : `${name}, you found the most sparks in ${ind.name}! You could be a ${role.name}, ${role.archetype.replace(/^The /, "the ")}. ${role.description} ${ind.subject} will help you get there.`;
   return { industry: top, role_id: role.id, role_name: role.name, icon: role.icon, archetype: role.archetype, message, ai: Boolean(aiRole) };
 }

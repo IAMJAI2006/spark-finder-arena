@@ -10,7 +10,7 @@ export default {
   fetch: withSupabase({ auth: "user" }, async (_req, ctx) => {
     const userId = (ctx.userClaims?.id ?? ctx.jwtClaims?.sub) as string;
     const admin = ctx.supabaseAdmin;
-    const { data: run, error } = await admin.rpc("create_run", { p_user: userId, p_count: 20 });
+    const { data: run, error } = await admin.rpc("create_run", { p_user: userId, p_count: 30 });
     if (error) return Response.json({ error: error.message }, { status: 400 });
 
     const aiEnabled = Boolean(Deno.env.get("OPENAI_API_KEY"));
