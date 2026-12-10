@@ -1,0 +1,21 @@
+{
+  "name": "spark-finder-arena",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "A multiplayer career quiz party game for kids, built on Supabase. A sequel to Spark Finder.",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "questions": "node scripts/build-questions.mjs",
+    "test:backend": "node scripts/smoke-test.mjs"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.120.0",
+    "qrcode": "^1.5.4"
+  },
+  "devDependencies": {
+    "vite": "^8.4.2"
+  }
+}

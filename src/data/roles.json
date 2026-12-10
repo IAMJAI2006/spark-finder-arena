@@ -1,0 +1,218 @@
+[
+ {
+  "id": "product",
+  "industry": "aerospace",
+  "name": "Product Design Engineer (R&D)",
+  "icon": "🎨",
+  "archetype": "The Inventor",
+  "description": "Invent useful things, make models, and improve them after each test. R&D means research and development."
+ },
+ {
+  "id": "robotics",
+  "industry": "aerospace",
+  "name": "Robotics / Mechatronics Engineer",
+  "icon": "🤖",
+  "archetype": "The Machine Tamer",
+  "description": "Bring motors, sensors, and computer instructions together so a robot can move accurately."
+ },
+ {
+  "id": "thermal",
+  "industry": "aerospace",
+  "name": "Thermal / Fluids R&D Engineer",
+  "icon": "🌡️",
+  "archetype": "The Flow Sage",
+  "description": "Study how heat and fluids move. Test ways to keep machines cool."
+ },
+ {
+  "id": "materials",
+  "industry": "aerospace",
+  "name": "Materials & Testing Engineer",
+  "icon": "🔬",
+  "archetype": "The Failure Detective",
+  "description": "Inspect broken parts, compare test results, and use evidence to find why a design failed."
+ },
+ {
+  "id": "manufacturing",
+  "industry": "aerospace",
+  "name": "Manufacturing / Process R&D Engineer",
+  "icon": "🏭",
+  "archetype": "The Efficiency Strategist",
+  "description": "Improve the steps in a factory so a team can make reliable products with the resources it has."
+ },
+ {
+  "id": "rocket",
+  "industry": "aerospace",
+  "name": "Aerospace Engineer",
+  "icon": "🚀",
+  "archetype": "The Space Explorer",
+  "description": "Design and test machines that fly, from aircraft to rockets."
+ },
+ {
+  "id": "patrol",
+  "industry": "service",
+  "name": "Police · Public Safety",
+  "icon": "🚦",
+  "archetype": "The Careful Observer",
+  "description": "Listen to the community, spot hazards, and help keep shared places safe."
+ },
+ {
+  "id": "investigator",
+  "industry": "service",
+  "name": "Police · Investigation & Intelligence",
+  "icon": "🕵️",
+  "archetype": "The Evidence Explorer",
+  "description": "Gather information, compare clues, and check whether they support a conclusion."
+ },
+ {
+  "id": "operations",
+  "industry": "service",
+  "name": "Armed Forces · Operations & Teamwork",
+  "icon": "🧭",
+  "archetype": "The Team Planner",
+  "description": "Teams train, plan, communicate, and practise working together. Try a peaceful supply-training exercise."
+ },
+ {
+  "id": "support",
+  "industry": "service",
+  "name": "Armed Forces · Engineering & Support",
+  "icon": "📡",
+  "archetype": "The Systems Helper",
+  "description": "Keep communications, equipment, and supplies ready for the team."
+ },
+ {
+  "id": "response",
+  "industry": "service",
+  "name": "Civil Defence · Emergency Response",
+  "icon": "🚒",
+  "archetype": "The Calm Communicator",
+  "description": "Emergency teams respond to fires, accidents, and medical emergencies. At our training desk, practise recording a clear message."
+ },
+ {
+  "id": "rescue",
+  "industry": "service",
+  "name": "Civil Defence · Rescue & Disaster Management",
+  "icon": "🛟",
+  "archetype": "The Relief Coordinator",
+  "description": "Plan relief supplies and coordinate help when communities face a disaster."
+ },
+ {
+  "id": "wellness",
+  "industry": "health",
+  "name": "Wellness Coach",
+  "icon": "🌱",
+  "archetype": "The Encourager",
+  "description": "Help people plan routines and encourage them as they practise."
+ },
+ {
+  "id": "bridge",
+  "industry": "civil",
+  "name": "Civil Engineer",
+  "icon": "🌉",
+  "archetype": "The Builder",
+  "description": "Design and test structures that connect communities, including roads and bridges."
+ },
+ {
+  "id": "nurse",
+  "industry": "medicine",
+  "name": "Registered Nurse",
+  "icon": "🩺",
+  "archetype": "The Careful Coordinator",
+  "description": "Nurses collect observations, keep clear patient records, and coordinate care. Practise those skills using invented case charts."
+ },
+ {
+  "id": "doctor",
+  "industry": "medicine",
+  "name": "Physician",
+  "icon": "🔎",
+  "archetype": "The Evidence Detective",
+  "description": "Physicians combine observations, questions, and test results to investigate health problems. Explore evidence and research using invented training records."
+ },
+ {
+  "id": "lab",
+  "industry": "medicine",
+  "name": "Medical Technologist / Lab Technician",
+  "icon": "🔬",
+  "archetype": "The Precision Explorer",
+  "description": "Laboratory professionals track specimens, use laboratory instruments, and check result quality. Work with invented specimen labels and instrument readings."
+ },
+ {
+  "id": "therapist",
+  "industry": "medicine",
+  "name": "Physical Therapist",
+  "icon": "🦾",
+  "archetype": "The Movement Coach",
+  "description": "Physical therapists assess movement and help people work toward functional goals. Explore fictional joint-angle records, access measurements, and equipment plans."
+ },
+ {
+  "id": "corporate-analyst",
+  "industry": "finance",
+  "name": "Corporate financial analyst",
+  "icon": "📊",
+  "archetype": "The Planner",
+  "description": "Help a company plan its money, pay its bills, and save for future projects."
+ },
+ {
+  "id": "fintech-analyst",
+  "industry": "finance",
+  "name": "Fintech analyst",
+  "icon": "🔍",
+  "archetype": "The Detective",
+  "description": "Use data and technology to understand digital payments and spot patterns that need checking."
+ },
+ {
+  "id": "wealth-adviser",
+  "industry": "finance",
+  "name": "Wealth adviser",
+  "icon": "🌱",
+  "archetype": "The Guide",
+  "description": "Listen to a person’s goals and help them understand savings, planning, and uncertainty."
+ },
+ {
+  "id": "commercial-credit",
+  "industry": "finance",
+  "name": "Commercial bank credit analyst",
+  "icon": "🏦",
+  "archetype": "The Checker",
+  "description": "Check business records and repayment figures to help a banking team understand a loan request."
+ },
+ {
+  "id": "investment-banking",
+  "industry": "finance",
+  "name": "Investment banking analyst",
+  "icon": "💼",
+  "archetype": "The Investigator",
+  "description": "Help organizations understand business value and ways to raise money for projects."
+ },
+ {
+  "id": "classroom-teacher",
+  "industry": "education",
+  "name": "Classroom teacher",
+  "icon": "📚",
+  "archetype": "The Guide",
+  "description": "Plan lessons, explain ideas, and check what each child understands."
+ },
+ {
+  "id": "digital-learning",
+  "industry": "education",
+  "name": "Digital learning designer",
+  "icon": "💻",
+  "archetype": "The Builder",
+  "description": "Build digital lessons that people can use in different ways, with clear activities and useful feedback."
+ },
+ {
+  "id": "academic-adviser",
+  "industry": "education",
+  "name": "University academic adviser",
+  "icon": "🎓",
+  "archetype": "The Planner",
+  "description": "Help students understand course choices, entry requirements, and timetables."
+ },
+ {
+  "id": "workplace-trainer",
+  "industry": "education",
+  "name": "Workplace trainer",
+  "icon": "🛠️",
+  "archetype": "The Coach",
+  "description": "Find skills people need at work, plan practice, and check whether the training helped."
+ }
+]
