@@ -70,7 +70,11 @@ function playerRoom(root, ctx, code) {
   };
 
   const conn = connectRoom(code, ctx.profile, 'player', {
-    onRoom: (r) => { room = { ...room, ...r }; render(); },
+    onRoom: (r) => {
+      room = { ...room, ...r };
+      render();
+      if (r.status === 'reveal' || r.status === 'finished') loadPlayers(); // fresh scores right away
+    },
     onPlayers: debounce(loadPlayers, 150),
     onPresence: (map) => { online = map; const n = stage.querySelector('#online'); if (n) n.textContent = onlineCount(); },
     onStatus: (status) => { connEl.textContent = status === 'SUBSCRIBED' ? '● live' : '● reconnecting'; connEl.classList.toggle('ok', status === 'SUBSCRIBED'); },

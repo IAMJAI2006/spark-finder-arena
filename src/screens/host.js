@@ -61,7 +61,11 @@ function hostRoom(root, ctx, code) {
   };
 
   const conn = connectRoom(code, ctx.profile, 'host', {
-    onRoom: (r) => { room = { ...room, ...r }; render(); },
+    onRoom: (r) => {
+      room = { ...room, ...r };
+      render();
+      if (r.status === 'reveal' || r.status === 'finished') loadPlayers();
+    },
     onPlayers: debounce(loadPlayers, 120),
     onPresence: (map) => { online = map; render(); },
     onReaction: (p) => { if (typeof p?.emoji === 'string' && p.emoji.length <= 8) { floatEmoji(reactions, p.emoji, p.name); sound.pop(); } },

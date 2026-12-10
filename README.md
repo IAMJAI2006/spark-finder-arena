@@ -49,6 +49,10 @@ supabase secrets set OPENAI_API_KEY=sk-... --remote=ctedadtpcytdxnwjmxbg
 npm install
 npm run dev          # http://localhost:5173
 npm run test:backend # end-to-end checks against the hosted Supabase project
+
+# Rehearse a party without a crowd
+node scripts/party-bots.mjs join ABCD 6   # 6 bot players join room ABCD (you host in the browser)
+node scripts/party-bots.mjs host 2        # a bot host runs a room; join it from your phone
 ```
 
 `.env` holds the project URL and the **publishable** key. Both are safe to ship to browsers, because Row Level Security and the database functions decide what that key can do.
