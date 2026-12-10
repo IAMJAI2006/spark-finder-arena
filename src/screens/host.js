@@ -110,7 +110,7 @@ function hostRoom(root, ctx, code) {
     const key = `${room.status}:${room.round}`;
     if (key !== viewKey) {
       viewKey = key;
-      cancelAnimationFrame(raf);
+      clearInterval(raf);
       if (room.status === 'lobby') renderLobby();
       else if (room.status === 'question') renderQuestion();
       else if (room.status === 'reveal') renderReveal();
@@ -185,17 +185,18 @@ function hostRoom(root, ctx, code) {
     const total = room.round_seconds * 1000;
     let lastSec = null;
     const tick = () => {
-      if (!alive || room.status !== 'question') return;
+      if (!alive || room.status !== 'question') return clearInterval(raf);
       const left = Math.max(0, Date.parse(room.round_ends_at) - conn.serverNow());
       const secs = Math.ceil(left / 1000);
       ring.style.strokeDashoffset = String(276.5 * (1 - Math.min(1, left / total)));
       ring.classList.toggle('low', left < 5000);
       secsEl.textContent = secs;
       if (secs <= 5 && secs !== lastSec && secs > 0) { lastSec = secs; sound.tick(); }
-      if (left <= 0) return reveal();
-      raf = requestAnimationFrame(tick);
+      if (left <= 0) { clearInterval(raf); reveal(); }
     };
-    raf = requestAnimationFrame(tick);
+    // setInterval (not requestAnimationFrame) keeps the timer honest even if the host tab is in the background.
+    raf = setInterval(tick, 200);
+    tick();
   }
 
   function standings(limit) {
@@ -247,7 +248,7 @@ function hostRoom(root, ctx, code) {
 
   return () => {
     alive = false;
-    cancelAnimationFrame(raf);
+    clearInterval(raf);
     window.removeEventListener('keydown', onKey);
     conn.leave();
   };

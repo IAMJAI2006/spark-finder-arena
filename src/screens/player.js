@@ -97,7 +97,7 @@ function playerRoom(root, ctx, code) {
     const key = `${room.status}:${room.round}:${myChoice.round === room.round ? 'locked' : 'open'}`;
     if (key === viewKey) return;
     viewKey = key;
-    cancelAnimationFrame(raf);
+    clearInterval(raf);
     if (room.status === 'lobby') renderLobby();
     else if (room.status === 'question') renderQuestion();
     else if (room.status === 'reveal') renderReveal();
@@ -131,7 +131,7 @@ function playerRoom(root, ctx, code) {
     stage.querySelectorAll('.opt').forEach((b) => b.addEventListener('click', () => answer(Number(b.dataset.choice))));
     const secsEl = stage.querySelector('#secs');
     const tick = () => {
-      if (!alive || room.status !== 'question') return;
+      if (!alive || room.status !== 'question') return clearInterval(raf);
       const left = Date.parse(room.round_ends_at) - conn.serverNow();
       secsEl.textContent = `${Math.max(0, Math.ceil(left / 1000))}s`;
       // If the host's screen dropped, any player can reveal once the timer is well past.
@@ -139,9 +139,9 @@ function playerRoom(root, ctx, code) {
         fallbackRevealRound = room.round;
         api.revealRound(code).catch(() => {});
       }
-      raf = requestAnimationFrame(tick);
     };
-    raf = requestAnimationFrame(tick);
+    raf = setInterval(tick, 250);
+    tick();
   }
 
   async function answer(choice) {
@@ -208,5 +208,5 @@ function playerRoom(root, ctx, code) {
     ctx.refreshProfile().catch(() => {});
   }
 
-  return () => { alive = false; cancelAnimationFrame(raf); conn.leave(); };
+  return () => { alive = false; clearInterval(raf); conn.leave(); };
 }

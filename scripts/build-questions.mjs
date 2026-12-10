@@ -31,7 +31,8 @@ for (const role of roles) {
   if (role.description) {
     questions.push({
       ...base, kind: 'career',
-      prompt: `Which career is this? “${role.description}”`,
+      // Don't give the answer away: "Nurses collect…" becomes "They collect…".
+      prompt: `Which career is this? “${role.description.replace(/^(Nurses|Physicians|Physical therapists|Emergency teams) /, 'They ')}”`,
       ...withAnswer([role.name, ...distractors(role, 2)], 0),
       explanation: `That's a ${role.name}: ${role.archetype}.`,
     });

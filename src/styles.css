@@ -244,7 +244,7 @@ legend { font-weight: 700; margin-bottom: 8px; }
 .count-pill { background: var(--lime); color: var(--ink); border-radius: 999px; padding: 2px 12px; font-size: 18px; margin-left: 6px; }
 .player-cloud { display: flex; flex-wrap: wrap; gap: 10px; align-content: flex-start; flex: 1; min-height: 120px; }
 .player-cloud.compact { min-height: 0; gap: 6px; }
-.p-chip { display: inline-flex; align-items: center; gap: 8px; padding: 6px 14px 6px 6px; border-radius: 999px; background: rgba(255, 255, 255, 0.08); font-weight: 700; animation: rise 0.3s ease-out; }
+.p-chip { display: inline-flex; align-items: center; gap: 8px; padding: 6px 14px 6px 6px; border-radius: 999px; background: rgba(255, 255, 255, 0.08); font-weight: 700; }
 .p-chip.away { opacity: 0.4; }
 .p-chip.done { background: rgba(47, 174, 111, 0.35); box-shadow: inset 0 0 0 2px #59d491; }
 .player-cloud.compact .p-chip span:not(.avatar) { display: none; }
